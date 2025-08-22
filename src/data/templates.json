@@ -1,0 +1,65 @@
+{
+  "templates": [
+    {
+      "id": "nextjs-landing",
+      "name": "Next.js Landing Page",
+      "description": "Modern landing page with hero section, features, and contact form",
+      "category": "Landing Pages",
+      "imageUrl": "/placeholder.svg?height=300&width=400",
+      "githubUrl": "https://github.com/vercel/next.js/tree/canary/examples/with-tailwindcss",
+      "tags": ["Next.js", "Tailwind CSS", "Landing Page"],
+      "difficulty": "Beginner"
+    },
+    {
+      "id": "react-dashboard",
+      "name": "React Admin Dashboard",
+      "description": "Complete admin dashboard with charts, tables, and user management",
+      "category": "Dashboards",
+      "imageUrl": "/placeholder.svg?height=300&width=400",
+      "githubUrl": "https://github.com/creativetimofficial/material-dashboard-react",
+      "tags": ["React", "Dashboard", "Admin Panel"],
+      "difficulty": "Intermediate"
+    },
+    {
+      "id": "ecommerce-store",
+      "name": "E-commerce Store",
+      "description": "Full-featured online store with product catalog and shopping cart",
+      "category": "E-commerce",
+      "imageUrl": "/placeholder.svg?height=300&width=400",
+      "githubUrl": "https://github.com/vercel/commerce",
+      "tags": ["Next.js", "E-commerce", "Stripe"],
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "blog-template",
+      "name": "Modern Blog",
+      "description": "Clean and minimal blog template with markdown support",
+      "category": "Blogs",
+      "imageUrl": "/placeholder.svg?height=300&width=400",
+      "githubUrl": "https://github.com/timlrx/tailwind-nextjs-starter-blog",
+      "tags": ["Next.js", "Blog", "Markdown"],
+      "difficulty": "Beginner"
+    },
+    {
+      "id": "portfolio-site",
+      "name": "Developer Portfolio",
+      "description": "Professional portfolio site for developers and designers",
+      "category": "Portfolios",
+      "imageUrl": "/placeholder.svg?height=300&width=400",
+      "githubUrl": "https://github.com/bchiang7/v4",
+      "tags": ["Portfolio", "React", "Gatsby"],
+      "difficulty": "Intermediate"
+    },
+    {
+      "id": "saas-landing",
+      "name": "SaaS Landing Page",
+      "description": "Conversion-optimized landing page for SaaS products",
+      "category": "Landing Pages",
+      "imageUrl": "/placeholder.svg?height=300&width=400",
+      "githubUrl": "https://github.com/shadcn-ui/taxonomy",
+      "tags": ["SaaS", "Landing Page", "Pricing"],
+      "difficulty": "Intermediate"
+    }
+  ],
+  "categories": ["Landing Pages", "Dashboards", "E-commerce", "Blogs", "Portfolios"]
+}
